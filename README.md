@@ -1,5 +1,5 @@
 # Manufacturing Downtime & HR Workforce Analytics
-[![Google Drive]((https://drive.google.com/drive/folders/1I7g4-_mjeoWTAmrRkABffJvbN_FhM-lW))
+[![Google Drive][((https://drive.google.com/drive/folders/1I7g4-_mjeoWTAmrRkABffJvbN_FhM-lW))](https://drive.google.com/drive/folders/1I7g4-_mjeoWTAmrRkABffJvbN_FhM-lW)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/184-rBOCiMDNz-5LIf7ssICKL9N2Xfp_d)
 

@@ -1,4 +1,5 @@
 # Manufacturing Downtime & HR Workforce Analytics
+[![Google Drive](https://img.shields.io/badge/Google%20Drive-View%20Files-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)]([PASTE_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1I7g4-_mjeoWTAmrRkABffJvbN_FhM-lW))
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/184-rBOCiMDNz-5LIf7ssICKL9N2Xfp_d)
 
